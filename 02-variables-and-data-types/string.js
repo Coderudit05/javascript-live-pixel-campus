@@ -9,3 +9,5 @@ console.log(emailId);
 
 let grade = "A";
 console.log(grade);
+
+console.log(typeof grade);

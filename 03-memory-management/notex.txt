@@ -1,0 +1,72 @@
+Memory Mangement in JavaScript
+
+TOC : 
+1) Topic 1: Memory Management in JavaScript
+2) It have two major types 
+    a)Static Memory Allocation
+    b)Dynamic Memory Allocation
+
+3) What is Memory Management?
+Memory management is the process of controlling and coordinating computer memory, assigning portions called blocks to various running
+
+4) What is Memory Leak?
+
+5) Why there is Automatic Memory Management in JavaScript?
+
+6) Memory Diagram 
+    A) Stack Memory -> It is also know as Call Stack Memory 
+    B) Heap Memory
+
+A) Stack Memory -> It is also know as Call Stack Memory 
+    - Stack memory is used for static memory allocation, which includes primitive data types and function calls. 
+    - It follows the Last In First Out (LIFO) principle.
+    - Memory is allocated and deallocated automatically when functions are called and returned.
+
+Note : Execution Context in Stack Memory : 1) Global Execution Context 2) Function Execution Context 3) Eval Execution Context
+
+    - When a function is called, a new execution context is created and pushed onto the stack.
+    - When the function returns, the execution context is popped off the stack, freeing up memory.
+
+    1) Global Execution Context
+        - Created when the JavaScript engine starts executing the code.
+        - Contains global variables and functions.
+
+    2) Function Execution Context
+        - Created when a function is called.
+        - Contains local variables and parameters.
+    3) Eval Execution Context
+        - Created when the eval() function is called.
+        - Contains variables and functions defined within the eval() function.
+
+B) Heap Memory
+    - Heap memory is used for dynamic memory allocation, which includes objects and arrays.
+    - It does not follow any specific order for allocation and deallocation.
+    - Memory management in the heap is more complex and requires garbage collection to free up unused memory.
+
+
+
+7) Memroy Diagram for Execution Context 
+    1) inside the global execution context -> lexical environment, variable environment, and the this binding, methods, and the outer environment reference....
+
+8) how exactly when a js code is executed the global level variabless , functions and objects are stored in the stack memory and heap memory respectively,need to show with a proper memory diagram and explain the process of memory allocation and deallocation in both stack and heap memory. 
+
+then also adding execution content for the function f1() calling and how the memory is allocated and deallocated for the function execution context.
+
+9) mention the use of refernece like for scope channing means (via singly linked List) when we have multiple function and if any top level function from the call stack wants to access the global variable or any variable from the outer function then it will use the reference to access the variable from the outer function or global scope. And this is done with the help of singly linked list where each function execution context has a reference to its outer environment.
+
+10) Lexical environment is implemented using a singly linked list where each execution context has a reference to its outer environment. This allows for scope chaining, enabling functions to access variables from their outer scopes.
+
+11) Call Stack is implemented using a stack data structure, which follows the Last In First Out (LIFO) principle. Each time a function is called, a new execution context is created and pushed onto the call stack. When the function returns, its execution context is popped off the stack, freeing up memory.
+
+12) Some misconceptions about memory management in JavaScript:
+    - JavaScript does not have manual memory management like languages such as C or C++. Instead, it relies on automatic garbage collection to manage memory.
+    - Developers do not need to explicitly allocate or deallocate memory for variables and objects. The JavaScript engine handles this automatically.
+    - However, developers should still be mindful of memory usage and avoid creating unnecessary references that can lead to memory leaks.
+    - Heap is not a part of execution context, it is a separate memory area used for dynamic memory allocation. The execution context only contains references to objects stored in the heap.
+    - Variables Environment is not a Stack memory, it is a part of the execution context that holds variable bindings and their values. It is used to manage the scope of variables within a function or block of code.
+
+
+13) When these memory will released or deallocated?
+    - Memory in the stack is automatically released when a function returns and its execution context is popped off the call stack.
+    - Memory in the heap is managed by the garbage collector, which periodically checks for objects that are no longer reachable and frees up their memory.
+    
