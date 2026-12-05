@@ -1,9 +1,15 @@
-// Undefined -> when you have declared a variable but never initialized it.
-//              then it's default value will become undefined
+// Undefined : It means you have created a variable you have't iniitialized it yet.
 
-let x = 50;
+let x = 10;
 console.log(x);
 
-let y;
+let y; // only variable declaration
 console.log(y);
-console.log(typeof undefined);
+
+// const z; -> when you are creating a const type variable you must need to initialize it.
+// console.log(z);
+
+var i;
+console.log(i);
+
+console.log(typeof i);

@@ -1,34 +1,49 @@
-// Non Primitive Data Types
+// Non-primitive Data Types in JavaScript :
 
-// Array ?
+// 1) Array 2) Function 3) Object
 
-let arr = [];
+// array syntax :
+
+let arr = [10, 50, 70, 30, 20];
 console.log(arr);
-console.log(typeof arr);
+console.log(typeof arr); // it is an object in javaScript
 
-arr = [1, 2, 3, 4, 6, 7, "Udit", true, false];
-console.log(arr);
+// function -> block of code
 
-// functions
-
-function sayHello() {
-  console.log("Hello udit bhaiya how are you");
+function withdrawMoney() {
+  console.log("heheh I am called");
 }
 
-sayHello();
-console.log(typeof sayHello);
+function checkBalance() {
+  console.log("hello bhaiya how are you!!!");
+}
 
-// Objects -> Key + value pair
+function depositeMoney() {
+  console.log("Bye bhaiya kal bapas aaja");
+}
 
-let accountInfo = {
-  name: "Udit Namdev",
+withdrawMoney();
+checkBalance();
+depositeMoney();
+
+console.log(typeof withdrawMoney);
+console.log(typeof checkBalance);
+console.log(typeof depositeMoney);
+
+// Objects in JavaScript
+
+let bankInfo = {};
+console.log(bankInfo);
+console.log(typeof bankInfo);
+bankInfo = {
+  userName: "Udit Namdev",
   id: 20,
-  age: 70,
-  address: "bhopal madhya pradesh",
+  gender: "Male",
+  city: "bhopal",
 };
 
-console.log(accountInfo);
-console.log(accountInfo.name);
-console.log(accountInfo.id);
-console.log(accountInfo.age);
-console.log(accountInfo.address);
+console.log(bankInfo);
+console.log(bankInfo.userName);
+console.log(bankInfo.id);
+console.log(bankInfo.gender);
+console.log(bankInfo.city);

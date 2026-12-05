@@ -1,13 +1,14 @@
-// String Data types
-// String -> It is sequence of characters -> used to add anything
+// String Data Types : -> Sequece of Characters
+// ways to create string -> double(""),single quote('') & also you can use backticks (``)
 
 let myName = "Udit Namdev";
-let emailId = "namdev6782@gmail.com";
+let myName2 = "Udit Namdev";
+let myName3 = `Udit Namdev`; // we will se this later
 
 console.log(myName);
-console.log(emailId);
+console.log(myName2);
+console.log(myName3);
 
-let grade = "A";
-console.log(grade);
-
-console.log(typeof grade);
+console.log(typeof myName);
+console.log(typeof myName2);
+console.log(typeof myName3);
