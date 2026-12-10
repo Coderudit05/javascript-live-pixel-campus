@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+  </head>
+  <body>
+    <form id="form" action="">
+      <input id="userName" type="text" placeholder="Enter Your name" />
+      <br /><br />
+      <input id="userAge" type="number" placeholder="Enter Your Age" />
+      <br /><br />
+      <input id="userPass" type="password" placeholder="Enter Your password" />
+      <br /><br />
+
+      <input id="btn" type="submit" value="Clickkkkk" />
+    </form>
+
+    <script>
+      const userName = document.getElementById("userName");
+      const userAge = document.getElementById("userAge");
+      const userPass = document.getElementById("userPass");
+
+    //   const form = document.getElementById("form");
+    const btn = document.getElementById('btn')
+
+      //   console.log(btn);
+
+      btn.addEventListener("click", function (e) {
+        e.preventDefault();
+        console.log("button clicked");
+
+        let newAge = Number(userAge.value);
+        console.log(typeof newAge)
+       
+      });
+    </script>
+  </body>
+</html>
